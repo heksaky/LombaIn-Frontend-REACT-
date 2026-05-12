@@ -1,0 +1,12 @@
+# Laravel
+lombain-api/vendor/
+lombain-api/.env
+lombain-api/storage/logs/
+lombain-api/storage/framework/cache/
+lombain-api/storage/framework/sessions/
+lombain-api/storage/framework/views/
+
+# React
+lombain-react/node_modules/
+lombain-react/.env
+lombain-react/dist/
